@@ -31,9 +31,12 @@ Thumbs.db
 # Large / temp data files
 *.tmp
 *.temp
-data/raw/*.csv
+
+# Data: keep only the two files the project needs (both gzip-compressed),
+# ignore everything else (uncompressed exports, notebook scratch copies, etc.)
+data/raw/*
+!data/raw/star_classification.csv.gz
 !data/raw/README.md
-data/processed/*.csv
+data/processed/*
+!data/processed/star_classification_clean.csv.gz
 !data/processed/README.md
-*.zip
-*.tar.gz
